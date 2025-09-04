@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SUNiver</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap 3 -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    body { background-color: #d7dbe2; }
+
+    .login-box { width: 360px; margin: 7% auto; }
+    .login-logo a {
+      font-size: 35px; text-align: center; display: block;
+      font-weight: bold; color: #333; text-decoration: none;
+    }
+    .login-logo .light { font-weight: 300; }
+
+    .login-box-body {
+      background: #fff; padding: 20px; border-top: 0; color: #666;
+      border: 0; border-radius: 0 !important; box-shadow: none !important;
+    }
+    .login-box-msg { margin: 0; text-align: center; padding: 0 20px 20px; }
+
+    /* ---- Estilo PLANO (sin curvas ni sombras) ---- */
+    .form-control,
+    .btn,
+    .input-group-addon {
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+    .form-control {
+      background-color: #ffffff !important;
+      border: 1px solid #d2d6de;
+    }
+    .form-control:focus {
+      border-color: #3c8dbc;
+      outline: 0;
+      box-shadow: none !important;
+    }
+    .btn { border-radius: 0 !important; box-shadow: none !important; }
+    .btn-primary {
+      background-color: #3c8dbc !important;
+      border-color: #367fa9 !important;
+    }
+    .btn-primary:hover,
+    .btn-primary:focus,
+    .btn-primary:active {
+      background-color: #367fa9 !important;
+      border-color: #2c6d93 !important;
+      box-shadow: none !important;
+    }
+
+    footer.login-box { text-align: center; margin-top: 30px; }
+    footer img { max-height: 40px; margin: 5px; }
+
+    .form-group {
+      position: relative;
+    }
+    .form-group .fa {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #999;
+    }
+  </style>
+</head>
+<body class="login-page">
+
+<div class="login-box">
+  <div class="login-logo">
+    <a href="#"><b>SUN</b><span class="light">iver</span></a>
+  </div>
+
+  <div class="login-box-body">
+    <p class="login-box-msg">Autentíquese para acceder</p>
+
+    <form id="login-form" action="https://universitarios.usfx.bo/Cuenta/security/login" method="post">
+      <input type="hidden" name="_csrf" value="CpRiPqMSi2sG0GvdKUCafHojn5kDUV6lb7TIf0dE2hJP-TBs9mvRKUmEEbxGB8weKkLXrFsGEtEkzaxLMnCJSg==">
+
+      <div class="form-group">
+        <input type="text" class="form-control" name="login-form[login]" placeholder="Carnet de Identidad" required>
+        <i class="fa fa-user"></i>
+      </div>
+
+      <div class="form-group">
+        <input type="password" class="form-control" name="login-form[password]" placeholder="Contraseña" required>
+        <i class="fa fa-lock"></i>
+      </div>
+
+      <div class="row">
+        <div class="col-xs-12">
+          <button type="submit" class="btn btn-primary btn-block" name="login-button">Ingresar</button>
+        </div>
+      </div>
+    </form>
+
+    <br>
+    <a href="/Cuenta/recovery/request">Olvidé mi contraseña</a>
+    <br><br>
+    <p style="color:red;">Nota: Si es la primera vez que ingresa al sistema, la contraseña será la fecha de nacimiento. Ej. 27/03/1624</p>
+  </div>
+
+  <br>
+  <iframe width="360" height="360" src="https://www.youtube.com/embed/YxD-B0kwtts" frameborder="0" allowfullscreen></iframe>
+</div>
+
+<footer class="login-box" style="padding:0;">
+  <div class="pull-right">
+    <img src="/images/dtic-small.png" alt="DTIC">
+  </div>
+  <img src="/images/usfx-small.png" alt="USFX">
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
